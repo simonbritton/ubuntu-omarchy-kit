@@ -1,0 +1,21 @@
+# Isolated WSL distro: no Windows drives, no Windows PATH.
+# Interop stays on only because VS Code Remote-WSL needs it.
+# Installed by wsl/isolate.sh (HOSTNAME is filled in there).
+[boot]
+systemd=true
+
+[user]
+default=__USER__
+
+[network]
+hostname=__HOSTNAME__
+generateHosts=true
+
+[automount]
+# Whole drives NOT mounted; /etc/fstab mounts only the two VS Code folders read-only
+enabled=false
+mountFsTab=true
+
+[interop]
+enabled=true
+appendWindowsPath=false

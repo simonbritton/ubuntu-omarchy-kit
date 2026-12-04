@@ -1,0 +1,6 @@
+{
+  "terminal.integrated.fontFamily": "'JetBrainsMono Nerd Font', 'JetBrainsMono NF', monospace",
+  "editor.fontFamily": "'JetBrainsMono Nerd Font', 'JetBrainsMono NF', monospace",
+  "editor.fontLigatures": true,
+  "terminal.integrated.defaultProfile.linux": "bash"
+}

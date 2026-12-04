@@ -1,0 +1,9 @@
+# Copy to kit.local.conf (git-ignored) and edit. Anything here overrides kit.conf.
+KIT_LABEL="WORK"
+KIT_LABEL_COLOR="red"
+GIT_NAME="Your Name"
+GIT_EMAIL="you@example.com"
+INSTALL_AZURE=1
+INSTALL_GCLOUD=1
+INSTALL_PWSH=1
+INSTALL_PWSH_M365=1
